@@ -1,0 +1,15 @@
+lib/
+main.dart
+screens/
+splash_screen.dart
+onboarding_crypto.dart
+onboarding_temple.dart
+onboarding_food.dart
+login_screen.dart
+widgets/
+onboarding_template.dart
+assets/
+onboarding_crypto.png
+onboarding_temple.png
+onboarding_food.png
+pubspec.yaml
